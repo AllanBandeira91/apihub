@@ -1,21 +1,33 @@
-MIT License
+CloudAPI — Termos de Licença e Uso do Código
+Copyright (c) 2026 CloudAPI / APIHub Developers
+Todos os direitos reservados.
 
-Copyright (c) 2026 APIHub Contributors
+Este projeto NÃO é um software open-source permissivo irrestrito.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Propriedade
+   Todos os direitos sobre a marca CloudAPI / APIHub e sobre o código
+   da plataforma pertencem aos seus desenvolvedores.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. Acesso ao código
+   O código-fonte pode ser visualizado publicamente neste repositório
+   para fins de avaliação, estudo e contribuição comunitária, sem
+   transferir direitos de propriedade, sublicenciamento ou exploração
+   comercial irrestrita.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. Contribuições
+   Contribuições públicas via Pull Requests são permitidas e
+   incentivadas nos termos de desenvolvimento comunitário da
+   plataforma. Ao enviar um Pull Request, você declara que possui
+   os direitos necessários sobre a contribuição e concede aos
+   desenvolvedores da CloudAPI o direito de incorporar, modificar
+   e redistribuir essa contribuição sob estes mesmos termos.
+
+4. Uso comercial e parcerias
+   Qualquer uso comercial, redistribuição, fork para fins de produto
+   concorrente, sublicenciamento ou parceria exige autorização
+   prévia. Para detalhes comerciais ou parcerias, contate:
+   apihubsupport@gmail.com
+
+5. Limitação
+   O software é fornecido "no estado em que se encontra", sem
+   garantias de qualquer tipo.

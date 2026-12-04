@@ -1,6 +1,6 @@
 # Guia de Contribuição para o CloudAPI
 
-Agradecemos o interesse em contribuir com o **CloudAPI**! Este é um projeto de código aberto com foco em qualidade, código legível, testes automatizados e custo zero de infraestrutura.
+Agradecemos o interesse em contribuir com o **CloudAPI**! Pull Requests públicos são bem-vindos nos termos de desenvolvimento comunitário da plataforma (veja `LICENSE`). Foco em qualidade, código legível e testes automatizados.
 
 ## Diretrizes de Desenvolvimento
 

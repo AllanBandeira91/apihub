@@ -21,7 +21,7 @@ export default function TermosPage() {
             </span>
           </div>
           <p className="text-xs text-zinc-400">
-            Última atualização: 17 de Novembro de 2026 • Termos reguladores do serviço CloudAPI (Em Desenvolvimento • Acesso Antecipado)
+            Última atualização: 4 de Dezembro de 2026 • Termos reguladores do serviço CloudAPI (Em Desenvolvimento • Acesso Antecipado)
           </p>
         </div>
 
@@ -70,7 +70,8 @@ export default function TermosPage() {
           <section className="space-y-3">
             <h2 className="text-xl font-bold text-white">5. Propriedade Intelectual e Modelo de Contribuição</h2>
             <p>
-              O CloudAPI é um software em desenvolvimento ativo com modelo de código disponível para acesso antecipado e colaboração com a comunidade (não é open-source irrestrito). Desenvolvedores e parceiros podem acessar a plataforma em desenvolvimento, reportar melhorias e submeter contribuições técnicas sujeitas à revisão e incorporação pela equipe oficial do CloudAPI.
+              Este projeto não é um software open-source permissivo irrestrito. Todos os direitos sobre a marca e o código da plataforma pertencem aos seus desenvolvedores. Contribuições públicas via Pull Requests são permitidas e incentivadas nos termos de desenvolvimento comunitário da plataforma. Para detalhes comerciais ou parcerias, contate{' '}
+              <a href="mailto:apihubsupport@gmail.com" className="text-blue-400 underline">apihubsupport@gmail.com</a>.
             </p>
           </section>
 
